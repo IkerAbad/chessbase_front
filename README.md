@@ -1,27 +1,55 @@
-# Chessbase
+# chessbase_front
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 15.1.5.
+Aplicación web en Angular 15 (febrero a junio de 2023, ciclo de DAM) para gestionar ejercicios de ajedrez. Su servidor es [chessbase_back](https://github.com/IkerAbad/chessbase_back).
 
-## Development server
+## Qué hay
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- Registro e inicio de sesión contra el servidor, con el token JWT guardado en el navegador y un interceptor que lo añade a las peticiones.
+- Módulo de ejercicios (título, creador y número de jugadores): listado con paginación, «mis ejercicios» (protegido con un guard), vista, alta y edición.
+- Páginas de perfil y tableros de usuario, moderador y administrador.
+- Corregí el interceptor: la cabecera `Authorization` se enviaba con el nombre literal de la constante en lugar de su valor.
+- `ng build` compila sin errores. No la he probado contra el servidor desde aquí.
 
-## Code scaffolding
+## Cómo probarla
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+Hace falta el servidor en `http://localhost:8080` (la dirección está escrita en los servicios). Luego:
 
-## Build
+```
+npm ci
+npx ng serve
+```
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+y abre `http://localhost:4200/`.
 
-## Running unit tests
+## Licencia
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+MIT, ver [LICENSE](LICENSE).
 
-## Running end-to-end tests
+---
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+# chessbase_front (English)
 
-## Further help
+A web application in Angular 15 (February to June 2023, DAM vocational course) to manage chess exercises. Its server is [chessbase_back](https://github.com/IkerAbad/chessbase_back).
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+## What's inside
+
+- Sign-up and login against the server, with the JWT kept in the browser and an interceptor that adds it to requests.
+- An exercises module (title, creator and number of players): a paginated list, "my exercises" (behind a guard), view, create and edit.
+- Profile pages and user, moderator and admin boards.
+- I fixed the interceptor: the `Authorization` header was being sent under the constant's literal name instead of its value.
+- `ng build` compiles without errors. I have not tested it against the server from here.
+
+## Trying it
+
+You need the server at `http://localhost:8080` (the address is hardcoded in the services). Then:
+
+```
+npm ci
+npx ng serve
+```
+
+and open `http://localhost:4200/`.
+
+## License
+
+MIT, see [LICENSE](LICENSE).
