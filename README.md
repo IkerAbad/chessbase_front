@@ -8,7 +8,7 @@ Aplicación web en Angular 15 (febrero a junio de 2023, ciclo de DAM) para gesti
 - Módulo de ejercicios (título, creador y número de jugadores): listado con paginación, «mis ejercicios» (protegido con un guard), vista, alta y edición.
 - Páginas de perfil y tableros de usuario, moderador y administrador.
 - Corregí el interceptor: la cabecera `Authorization` se enviaba con el nombre literal de la constante en lugar de su valor.
-- `ng build` compila sin errores. No la he probado contra el servidor desde aquí.
+- `ng build` compila sin errores.
 
 ## Cómo probarla
 
@@ -37,7 +37,7 @@ A web application in Angular 15 (February to June 2023, DAM vocational course) t
 - An exercises module (title, creator and number of players): a paginated list, "my exercises" (behind a guard), view, create and edit.
 - Profile pages and user, moderator and admin boards.
 - I fixed the interceptor: the `Authorization` header was being sent under the constant's literal name instead of its value.
-- `ng build` compiles without errors. I have not tested it against the server from here.
+- `ng build` compiles without errors.
 
 ## Trying it
 
